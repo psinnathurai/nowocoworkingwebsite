@@ -2,14 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://nowo.space/</loc>
-    <lastmod>2026-10-16</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://nowo.space/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nowo.space/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nowo.space/"/>
   </url>
   <url>
     <loc>https://nowo.space/en/</loc>
-    <lastmod>2026-10-16</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://nowo.space/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nowo.space/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nowo.space/"/>
@@ -133,5 +133,33 @@
   <url>
     <loc>https://nowo.space/datenschutz.html</loc>
     <lastmod>2026-09-27</lastmod>
+  </url>
+  <url>
+    <loc>https://nowo.space/success-stories.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="de-CH" href="https://nowo.space/success-stories.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nowo.space/en/success-stories.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nowo.space/success-stories.html"/>
+  </url>
+  <url>
+    <loc>https://nowo.space/en/success-stories.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="de-CH" href="https://nowo.space/success-stories.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nowo.space/en/success-stories.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nowo.space/success-stories.html"/>
+  </url>
+  <url>
+    <loc>https://nowo.space/success-story-sxp-consulting.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="de-CH" href="https://nowo.space/success-story-sxp-consulting.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nowo.space/en/success-story-sxp-consulting.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nowo.space/success-story-sxp-consulting.html"/>
+  </url>
+  <url>
+    <loc>https://nowo.space/en/success-story-sxp-consulting.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="de-CH" href="https://nowo.space/success-story-sxp-consulting.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nowo.space/en/success-story-sxp-consulting.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nowo.space/success-story-sxp-consulting.html"/>
   </url>
 </urlset>

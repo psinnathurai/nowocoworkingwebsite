@@ -25,7 +25,7 @@
 <meta name="twitter:image" content="https://nowo.space/assets/og-image.jpg">
 <link rel="preconnect" href="https://nowocoworkingspace-dkcscqdjdsbnhveu.westeurope-01.azurewebsites.net" crossorigin>
 <link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/style.css?v=4">
+<link rel="stylesheet" href="assets/style.css?v=5">
 <link rel="icon" type="image/png" href="assets/img/nowo-logo.png">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <script type="application/ld+json">
@@ -98,7 +98,7 @@
 }
 </script>
 <script>document.documentElement.classList.add("js")</script>
-<script src="assets/main.js?v=4" defer></script>
+<script src="assets/main.js?v=5" defer></script>
 <!-- Google tag (gtag.js), lädt erst nach Einwilligung -->
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -120,11 +120,9 @@
     <a class="nav-brand" href="index.html" aria-label="Nowo Startseite"><img src="assets/img/nowo-wordmark.png" width="422" height="139" alt="Nowo Coworking Space"></a>
     <span class="avail-badge" id="avail-badge" aria-live="polite"></span>
     <nav class="topnav" aria-label="Hauptnavigation">
-      <a class="nav-link" href="angebote.html">Angebote</a>
-      <a class="nav-link" href="sitzungszimmer-rheintal.html">Sitzungszimmer</a>
-      <a class="nav-link" href="coworking-firmen.html">Für Firmen</a>
+      <div class="nav-group"><button type="button" class="nav-link nav-parent" aria-expanded="false" aria-controls="nav-angebot">Angebot</button><div class="nav-drop" id="nav-angebot"><a href="angebote.html">Coworking &amp; Preise</a><a href="sitzungszimmer-rheintal.html">Sitzungszimmer</a><a href="domiziladresse-rheintal.html">Domiziladresse</a><a href="coworking-firmen.html">Für Firmen</a><a href="coworking-grenzgaenger.html">Für Grenzgänger</a></div></div>
       <a class="nav-link" href="standort.html">Standort</a>
-      <a class="nav-link" href="ueber-uns.html" aria-current="page">Über uns</a>
+      <div class="nav-group"><button type="button" class="nav-link nav-parent is-current" aria-expanded="false" aria-controls="nav-ueber">Über uns</button><div class="nav-drop" id="nav-ueber"><a href="ueber-uns.html" aria-current="page">Über Nowo</a><a href="success-stories.html">Success Stories</a></div></div>
       <a class="nav-link" href="index.html#events">Events</a>
       <a class="nav-link" href="index.html#kontakt">Kontakt</a>
       <span class="langtog" role="group" aria-label="Sprache"><a class="langbtn" href="ueber-uns.html" hreflang="de-CH" lang="de" aria-current="true">DE</a><a class="langbtn" href="en/about.html" hreflang="en" lang="en">EN</a></span>
@@ -133,13 +131,19 @@
     </nav>
   </div>
   <nav class="mobile-menu" id="mobile-menu" aria-label="Menü" hidden>
-    <a href="angebote.html">Angebote</a>
-    <a href="sitzungszimmer-rheintal.html">Sitzungszimmer</a>
-    <a href="coworking-firmen.html">Für Firmen</a>
-    <a href="standort.html">Standort</a>
-    <a href="ueber-uns.html">Über uns</a>
-    <a href="index.html#events">Events</a>
-    <a href="index.html#kontakt">Kontakt</a>
+    <span class="mm-label">Angebot</span>
+    <a class="mm-sub" href="angebote.html">Coworking &amp; Preise</a>
+    <a class="mm-sub" href="sitzungszimmer-rheintal.html">Sitzungszimmer</a>
+    <a class="mm-sub" href="domiziladresse-rheintal.html">Domiziladresse</a>
+    <a class="mm-sub" href="coworking-firmen.html">Für Firmen</a>
+    <a class="mm-sub" href="coworking-grenzgaenger.html">Für Grenzgänger</a>
+    <span class="mm-label">Über uns</span>
+    <a class="mm-sub" href="ueber-uns.html" aria-current="page">Über Nowo</a>
+    <a class="mm-sub" href="success-stories.html">Success Stories</a>
+    <span class="mm-label">Nowo</span>
+    <a class="mm-sub" href="standort.html">Standort</a>
+    <a class="mm-sub" href="index.html#events">Events</a>
+    <a class="mm-sub" href="index.html#kontakt">Kontakt</a>
     <span class="langtog" style="margin-top: var(--space-3); align-self: flex-start;" role="group" aria-label="Sprache"><a class="langbtn" href="ueber-uns.html" hreflang="de-CH" lang="de" aria-current="true">DE</a><a class="langbtn" href="en/about.html" hreflang="en" lang="en">EN</a></span>
   </nav>
 </header>
@@ -172,7 +176,7 @@
         <address><strong>Nowo Coworking Space GmbH</strong><br>Bahnhofstrasse 14<br>9443 Widnau, Schweiz</address>
       </div>
       <div><h2>Angebote</h2><ul><li><a href="angebote.html">Angebote & Preise</a></li><li><a href="sitzungszimmer-rheintal.html">Sitzungszimmer</a></li><li><a href="domiziladresse-rheintal.html">Domiziladresse</a></li><li><a href="coworking-firmen.html">Für Firmen</a></li></ul></div>
-      <div><h2>Nowo</h2><ul><li><a href="standort.html">Standort & Anfahrt</a></li><li><a href="ueber-uns.html">Über uns</a></li><li><a href="coworking-grenzgaenger.html">Für Grenzgänger</a></li><li><a href="coworking-heerbrugg.html">Anreise ab Heerbrugg</a></li></ul></div>
+      <div><h2>Nowo</h2><ul><li><a href="standort.html">Standort & Anfahrt</a></li><li><a href="ueber-uns.html">Über uns</a></li><li><a href="success-stories.html">Success Stories</a></li><li><a href="coworking-grenzgaenger.html">Für Grenzgänger</a></li><li><a href="coworking-heerbrugg.html">Anreise ab Heerbrugg</a></li></ul></div>
       <div><h2>Kontakt</h2><ul><li><a href="tel:+41798189171">079 818 91 71</a></li><li><a href="mailto:hello@nowo.space">hello@nowo.space</a></li><li><a href="https://booking.nowo.space" target="_blank" rel="noopener">Buchungsportal</a></li><li><a href="https://instagram.com/nowocoworkingspace" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.linkedin.com/company/106627344" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
     </div>
     <div class="foot-base"><span>© 2026 Nowo Coworking Space GmbH</span><span class="row" style="gap: 8px 20px;"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><button type="button" class="btn-link" data-consent-open style="color: inherit; font-size: inherit;">Cookie-Einstellungen</button></span></div>

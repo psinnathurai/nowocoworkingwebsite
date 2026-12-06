@@ -35,14 +35,17 @@
 Mindestlaufzeit: Monatsabo 1 Monat, Jahresabo 1 Jahr. Tages- und Halbtagespässe ohne Bindung.
 
 ## Seiten
-- [Startseite (DE)](https://nowo.space/): Überblick, Räume, Firmen und Grenzgänger, Bewertungen, Kontakt
+- [Startseite (DE)](https://nowo.space/): Überblick, Räume, Firmen und Grenzgänger, Events, Kontakt
 - [Angebote & Mitgliedschaften](https://nowo.space/angebote.html)
 - [Standort & Anfahrt](https://nowo.space/standort.html)
 - [Über uns](https://nowo.space/ueber-uns.html)
+- [Success Stories](https://nowo.space/success-stories.html): Firmen, die bei Nowo gestartet und gewachsen sind
+- [Success Story SXP Consulting](https://nowo.space/success-story-sxp-consulting.html): Odoo-Partner im Rheintal, im Januar 2026 gegründet, bei Nowo gestartet, zieht am 1. Januar 2027 in ein eigenes Büro in Widnau
 - [Homepage (EN)](https://nowo.space/en/)
 - [Plans & memberships (EN)](https://nowo.space/en/plans.html)
 - [Location (EN)](https://nowo.space/en/location.html)
 - [About us (EN)](https://nowo.space/en/about.html)
+- [Success stories (EN)](https://nowo.space/en/success-stories.html)
 - [Sitzungszimmer mieten Rheintal](https://nowo.space/sitzungszimmer-rheintal.html)
 - [Domiziladresse Rheintal](https://nowo.space/domiziladresse-rheintal.html)
 - [Coworking für Grenzgänger](https://nowo.space/coworking-grenzgaenger.html)

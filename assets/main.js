@@ -14,6 +14,28 @@
     document.addEventListener("keydown", function (e) { if (e.key === "Escape") setOpen(false); });
   }
 
+  var parents = document.querySelectorAll(".nav-parent");
+  var closeGroups = function (except) {
+    parents.forEach(function (b) { if (b !== except) b.setAttribute("aria-expanded", "false"); });
+  };
+  parents.forEach(function (b) {
+    b.addEventListener("click", function () {
+      var open = b.getAttribute("aria-expanded") !== "true";
+      closeGroups(b);
+      b.setAttribute("aria-expanded", String(open));
+      if (!open) b.blur();
+    });
+  });
+  if (parents.length) {
+    document.addEventListener("click", function (e) { if (!e.target.closest(".nav-group")) closeGroups(); });
+    document.addEventListener("keydown", function (e) {
+      if (e.key !== "Escape") return;
+      closeGroups();
+      var a = document.activeElement;
+      if (a && a.closest && a.closest(".nav-group")) a.blur();
+    });
+  }
+
   var feats = document.querySelectorAll(".feature");
   if ("IntersectionObserver" in window && feats.length) {
     var io = new IntersectionObserver(function (entries) {
